@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#f6f3ed" />
+    <title>Siyuan Chen · Epidemiology and biostatistics</title>
+    <meta
+      name="description"
+      content="Siyuan (Ricole) Chen. Research assistant in epidemiology and biostatistics, working on causal inference, explainable clinical risk models, and multimodal histopathology."
+    />
+    <meta property="og:title" content="Siyuan (Ricole) Chen" />
+    <meta
+      property="og:description"
+      content="Epidemiology and biostatistics. Causal inference, explainable risk models, and multimodal histopathology."
+    />
+    <meta property="og:type" content="profile" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body class="min-h-dvh">
+    <a class="skip" href="#content">Skip to content</a>
+
+    <header class="sticky top-0 z-20 border-b border-line bg-paper">
+      <div class="h-0.5 bg-accent" aria-hidden="true"></div>
+      <div class="mx-auto max-w-[40.5rem] px-5 py-3.5 sm:px-6">
+        <div class="flex items-baseline justify-between gap-4">
+          <a href="#top" class="font-serif text-[1.05rem] leading-none tracking-tight text-ink no-underline">
+            Siyuan Chen
+          </a>
+          <a class="cv-btn shrink-0" href="/Siyuan-Chen-CV.pdf" download="Siyuan-Chen-CV.pdf">
+            Download CV
+          </a>
+        </div>
+        <nav class="mt-3" aria-label="Sections">
+          <ul class="flex flex-wrap gap-x-4 gap-y-1 font-sans text-[0.8125rem] text-muted">
+            <li><a class="no-underline hover:text-ink" href="#about">About</a></li>
+            <li><a class="no-underline hover:text-ink" href="#research">Research</a></li>
+            <li><a class="no-underline hover:text-ink" href="#publications">Publications</a></li>
+            <li><a class="no-underline hover:text-ink" href="#projects">Projects</a></li>
+            <li><a class="no-underline hover:text-ink" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="content" class="mx-auto max-w-[40.5rem] px-5 pb-20 sm:px-6">
+      <div id="top" class="pt-12 sm:pt-16">
+        <p class="font-sans text-[0.72rem] font-medium uppercase tracking-[0.18em] text-muted">
+          Epidemiology and biostatistics
+        </p>
+        <h1 class="mt-3 max-w-[16ch] text-[2.65rem] font-medium leading-[1.05] tracking-[-0.025em] text-balance sm:text-[3.35rem]">
+          Siyuan (Ricole) Chen
+        </h1>
+        <p class="mt-6 text-lg leading-snug text-pretty">
+          Research Assistant, MACHAMP Lab, University of Maryland.
+        </p>
+        <p class="mt-3 font-sans text-sm leading-relaxed text-muted">
+          Causal inference
+          <span class="px-1.5 text-faint" aria-hidden="true">·</span>
+          Explainable risk models
+          <span class="px-1.5 text-faint" aria-hidden="true">·</span>
+          Multimodal pathology
+        </p>
+      </div>
+
+      <section id="about" class="mt-14 scroll-mt-32 border-t border-line pt-10" aria-labelledby="about-heading">
+        <h2 id="about-heading" class="font-serif text-[1.65rem] font-medium leading-tight tracking-tight">
+          About me
+        </h2>
+        <div class="mt-5 space-y-4">
+          <p class="text-pretty">
+            I study questions where a good prediction is not the same thing as a cause. I am a research assistant with Dr. Jeremy Rubin at the MACHAMP Lab, University of Maryland, working on multimodal histopathology in head and neck cancer and on the design of an observational radiotherapy comparison. Previously I worked with Dr. Fahad Mostafa at Arizona State University on explainable models for Alzheimer’s disease. My MPH capstone, with Dr. Daniel Griffiths and Prof. Alex Collie, compared Australian compensation schemes for catastrophic injury.
+          </p>
+          <p class="text-pretty">
+            The through-line is specification and checking: write the target trial down before looking at outcomes, look at balance after matching, and keep a feature-importance ranking from being read as an effect. The same habit applies to administrative data, where a comparison is only as strong as the reports underneath it.
+          </p>
+        </div>
+
+        <div class="mt-10">
+          <h3 class="font-sans text-[0.72rem] font-medium uppercase tracking-[0.16em] text-muted">
+            Education
+          </h3>
+          <ul class="mt-4 space-y-4">
+            <li>
+              <p>Master of Public Health, Epidemiology and Biostatistics</p>
+              <p class="mt-0.5 font-sans text-sm text-muted">The University of Melbourne · 2023–2025</p>
+            </li>
+            <li>
+              <p>Bachelor of Arts, Medical English and Linguistics</p>
+              <p class="mt-0.5 font-sans text-sm text-muted">Nanjing Medical University · 2019–2023</p>
+            </li>
+          </ul>
+        </div>
+
+        <p class="mt-8 text-pretty text-[1rem] leading-relaxed text-muted">
+          R, Python (scikit-learn, XGBoost, SHAP, EconML), Stata, QuPath, and LaTeX. English and Mandarin.
+        </p>
+      </section>
+
+      <section id="research" class="mt-14 scroll-mt-32 border-t border-line pt-10" aria-labelledby="research-heading">
+        <h2 id="research-heading" class="font-serif text-[1.65rem] font-medium leading-tight tracking-tight">
+          Research interests
+        </h2>
+        <ol class="mt-8 space-y-8">
+          <li class="grid grid-cols-[2.25rem_1fr] gap-x-2">
+            <span class="pt-0.5 font-serif italic text-muted">01</span>
+            <div>
+              <h3 class="text-xl font-medium leading-snug tracking-tight">Causal inference in observational studies</h3>
+              <p class="mt-2 text-pretty">
+                Target trial emulation for clinical comparisons, coarsened exact matching, inverse-probability weighting, marginal structural models, and sensitivity checks for truncated weights and missing data.
+              </p>
+            </div>
+          </li>
+          <li class="grid grid-cols-[2.25rem_1fr] gap-x-2">
+            <span class="pt-0.5 font-serif italic text-muted">02</span>
+            <div>
+              <h3 class="text-xl font-medium leading-snug tracking-tight">Explainable risk models</h3>
+              <p class="mt-2 text-pretty">
+                Global rankings from penalized regression, tree ensembles, and SHAP, read next to double machine learning, so predictive importance stays distinct from an association that might be modifiable.
+              </p>
+            </div>
+          </li>
+          <li class="grid grid-cols-[2.25rem_1fr] gap-x-2">
+            <span class="pt-0.5 font-serif italic text-muted">03</span>
+            <div>
+              <h3 class="text-xl font-medium leading-snug tracking-tight">Multimodal cancer pathology</h3>
+              <p class="mt-2 text-pretty">
+                Whole-slide images, transcriptomic signatures, and clinical outcomes in small cohorts, including what slide quality and a pretrained model can and cannot add when the sample is a few dozen cases.
+              </p>
+            </div>
+          </li>
+          <li class="grid grid-cols-[2.25rem_1fr] gap-x-2">
+            <span class="pt-0.5 font-serif italic text-muted">04</span>
+            <div>
+              <h3 class="text-xl font-medium leading-snug tracking-tight">Comparability of health-system data</h3>
+              <p class="mt-2 text-pretty">
+                Administrative and policy series that do not share definitions, and ways of showing where the record is too thin to support a comparison.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="publications" class="mt-14 scroll-mt-32 border-t border-line pt-10" aria-labelledby="publications-heading">
+        <h2 id="publications-heading" class="font-serif text-[1.65rem] font-medium leading-tight tracking-tight">
+          Publications
+        </h2>
+        <div class="mt-8 space-y-8">
+          <article>
+            <p class="font-sans text-[0.7rem] font-medium uppercase tracking-[0.16em] text-muted">
+              Preprint · under review
+            </p>
+            <p class="citation mt-2">
+              1. <span class="font-medium">Chen S</span>, Mostafa F. A Modular Multiagent AI Explanation Framework and Causal Association Study for Risk Analysis of Alzheimer’s Disease.
+              <span class="italic">medRxiv</span>. 2026.
+              <a class="link break-words" href="https://doi.org/10.64898/2026.12.05.26369743">doi:10.64898/2026.12.05.26369743</a>.
+              Under review at <span class="italic">BMC Medical Informatics and Decision Making</span>.
+            </p>
+          </article>
+          <article>
+            <p class="font-sans text-[0.7rem] font-medium uppercase tracking-[0.16em] text-muted">
+              In preparation
+            </p>
+            <p class="citation mt-2">
+              2. Monga A, Thipparthi RR, Vo J, Chen R, Carreras R, <span class="font-medium">Chen S</span>, Rubin J, Sarder P. Predictive modeling with multisite renal pathomics data: why data harmonization matters.
+              Manuscript in preparation. Target journal: <span class="italic">American Journal of Transplantation</span>.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="mt-14 scroll-mt-32 border-t border-line pt-10" aria-labelledby="projects-heading">
+        <h2 id="projects-heading" class="font-serif text-[1.65rem] font-medium leading-tight tracking-tight">
+          Projects
+        </h2>
+        <div class="mt-8 divide-y divide-line">
+          <article class="grid gap-1 py-6 first:pt-0 sm:grid-cols-[6.75rem_1fr] sm:gap-x-6">
+            <p class="font-sans text-sm text-muted sm:pt-1">2026–</p>
+            <div>
+              <h3 class="text-xl font-medium leading-snug tracking-tight">
+                Multimodal cohort of cisplatin-treated oral cavity cancer
+              </h3>
+              <p class="mt-1 font-sans text-sm leading-relaxed text-muted">
+                MACHAMP Lab, University of Maryland · Advisor: Dr. Jeremy Rubin · April 2026 – present
+              </p>
+              <p class="mt-3 text-pretty">
+                Assembled 43 cisplatin-treated oral cavity squamous cell carcinoma cases from TCGA-HNSC, linking diagnostic H&amp;E whole-slide images, RNA-seq, and clinical metadata. Scored a 10-gene glycolysis signature from TPM values, standardized within gene across the cohort, and started a QuPath review of which slides can support annotation and morphological features.
+              </p>
+            </div>
+          </article>
+
+          <article class="grid gap-1 py-6 sm:grid-cols-[6.75rem_1fr] sm:gap-x-6">
+            <p class="font-sans text-sm text-muted sm:pt-1">2026</p>
+            <div>
+              <h3 class="text-xl font-medium leading-snug tracking-tight">
+                Causal plan for photon versus proton radiotherapy
+              </h3>
+              <p class="mt-1 font-sans text-sm leading-relaxed text-muted">
+                NIH R01 revision · PI: Dr. A. Sultan · Biostatistics with Dr. J. Rubin · Resubmitted October 2026
+              </p>
+              <p class="mt-3 text-pretty">
+                Contributed the causal framework and statistical analysis plan for a 400-participant study of oral toxicity and the oral microbiome after proton versus photon radiotherapy for oropharyngeal cancer. The plan fixes eligibility, treatment strategies, time zero, and the causal contrast before outcomes are analyzed. Estimation uses coarsened exact matching on HPV status and concurrent chemotherapy, then an inverse-probability-weighted marginal structural model, with weight truncation, longitudinal microbiome models, Holm control for two confirmatory endpoints, and multiple imputation with a tipping-point check.
+              </p>
+            </div>
+          </article>
+
+          <article class="grid gap-1 py-6 sm:grid-cols-[6.75rem_1fr] sm:gap-x-6">
+            <p class="font-sans text-sm text-muted sm:pt-1">2026</p>
+            <div>
+              <h3 class="text-xl font-medium leading-snug tracking-tight">
+                Explanation and causal association in Alzheimer’s disease risk
+              </h3>
+              <p class="mt-1 font-sans text-sm leading-relaxed text-muted">
+                Mostafa Lab, Arizona State University · Advisor: Dr. Fahad Mostafa · March – November 2026
+              </p>
+              <p class="mt-3 text-pretty">
+                Built classifiers for Alzheimer’s diagnosis in 2,149 adults aged 60–90. Gradient boosting had the highest discrimination (AUROC 0.946; 95% CI 0.92–0.97). Penalized regression, random forest, gradient boosting, and SHAP agreed on a short list of global markers — functional assessment, activities of daily living, MMSE, memory complaints, and behavioral problems — while patient-level explanations differed. Cross-fitted double machine learning did not support lifestyle associations, which is reported separately from predictive performance.
+              </p>
+            </div>
+          </article>
+
+          <article class="grid gap-1 py-6 sm:grid-cols-[6.75rem_1fr] sm:gap-x-6">
+            <p class="font-sans text-sm text-muted sm:pt-1">2024–25</p>
+            <div>
+              <h3 class="text-xl font-medium leading-snug tracking-tight">
+                Compensation schemes for catastrophic injury in Australia
+              </h3>
+              <p class="mt-1 font-sans text-sm leading-relaxed text-muted">
+                Griffiths Lab, University of Melbourne · Advisors: Dr. Daniel Griffiths and Prof. Alex Collie · MPH capstone, 2024–2025
+              </p>
+              <p class="mt-3 text-pretty">
+                Compared state schemes for compensable catastrophic injury, reconciling a decade of jurisdictional reports (2013–2023) that do not share definitions or complete time series. Developed a confidence-assessment framework so gaps in reliability stay visible, rather than being smoothed into one ranking.
+              </p>
+            </div>
+          </article>
+
+          <article class="grid gap-1 py-6 sm:grid-cols-[6.75rem_1fr] sm:gap-x-6">
+            <p class="font-sans text-sm text-muted sm:pt-1">2021–22</p>
+            <div>
+              <h3 class="text-xl font-medium leading-snug tracking-tight">
+                Lesion burden on pediatric chest CT
+              </h3>
+              <p class="mt-1 font-sans text-sm leading-relaxed text-muted">
+                Ge Lab, Nanjing Medical University · Advisor: Prof. Xuhua Ge · November 2021 – June 2022
+              </p>
+              <p class="mt-3 text-pretty">
+                Helped curate and annotate more than 100 pediatric chest HRCT studies and adapt an adult imaging pipeline, with U-Net for lesion segmentation and a VGG network for density. Co-developed a lesion-burden index that combines each lesion’s volume and density, then related it to pathogen load, inflammatory markers, treatment duration, and length of stay.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="mt-14 scroll-mt-32 border-t border-line pt-10" aria-labelledby="contact-heading">
+        <h2 id="contact-heading" class="font-serif text-[1.65rem] font-medium leading-tight tracking-tight">
+          Contact
+        </h2>
+        <p class="mt-5 max-w-[36rem] text-pretty">
+          I am glad to hear about causal inference, clinical prediction, and histopathology projects.
+        </p>
+        <address class="mt-8 not-italic">
+          <dl class="space-y-5">
+            <div class="grid gap-1 sm:grid-cols-[7.5rem_1fr] sm:gap-4">
+              <dt class="font-sans text-sm text-muted sm:pt-1">Email</dt>
+              <dd>
+                <a class="link break-words" href="mailto:flyingricole@gmail.com">flyingricole@gmail.com</a>
+              </dd>
+            </div>
+            <div class="grid gap-1 sm:grid-cols-[7.5rem_1fr] sm:gap-4">
+              <dt class="font-sans text-sm text-muted sm:pt-1">LinkedIn</dt>
+              <dd>
+                <a class="link break-words" href="https://www.linkedin.com/in/ricolechen">linkedin.com/in/ricolechen</a>
+              </dd>
+            </div>
+            <div class="grid gap-1 sm:grid-cols-[7.5rem_1fr] sm:gap-4">
+              <dt class="font-sans text-sm text-muted sm:pt-1">Phone</dt>
+              <dd>
+                <a class="link" href="tel:+61423929006">+61 423 929 006</a>
+              </dd>
+            </div>
+            <div class="grid gap-1 sm:grid-cols-[7.5rem_1fr] sm:items-center sm:gap-4">
+              <dt class="font-sans text-sm text-muted">CV</dt>
+              <dd>
+                <a class="cv-btn" href="/Siyuan-Chen-CV.pdf" download="Siyuan-Chen-CV.pdf">Download CV</a>
+              </dd>
+            </div>
+          </dl>
+        </address>
+      </section>
+
+      <footer class="mt-16 border-t border-line pt-6">
+        <p class="font-sans text-sm text-muted">Siyuan (Ricole) Chen</p>
+        <p class="mt-1 font-sans text-sm text-faint">Updated December 2026</p>
+      </footer>
+    </main>
+  </body>
+</html>
