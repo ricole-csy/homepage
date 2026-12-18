@@ -149,15 +149,20 @@
   position: relative;
 }
 
-@media (min-width: 1180px) {
+@media (min-width: 900px) {
+  #top {
+    padding-right: 12.75rem;
+  }
+
   .portrait {
     position: absolute;
-    bottom: 0;
-    left: 100%;
-    width: 11.75rem;
+    top: 4rem;
+    right: 0;
+    bottom: auto;
+    left: auto;
+    width: 11.5rem;
     max-width: none;
-    margin-top: 0;
-    margin-left: 1.75rem;
+    margin: 0;
   }
 }
 
