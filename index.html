@@ -16,7 +16,7 @@
       content="Epidemiology and biostatistics. Causal inference, explainable risk models, and multimodal histopathology."
     />
     <meta property="og:type" content="profile" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="%BASE_URL%favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body class="min-h-dvh">
@@ -29,7 +29,7 @@
           <a href="#top" class="font-serif text-[1.05rem] leading-none tracking-tight text-ink no-underline">
             Siyuan Chen
           </a>
-          <a class="cv-btn shrink-0" href="/Siyuan-Chen-CV.pdf" download="Siyuan-Chen-CV.pdf">
+          <a class="cv-btn shrink-0" href="%BASE_URL%Siyuan-Chen-CV.pdf" download="Siyuan-Chen-CV.pdf">
             Download CV
           </a>
         </div>
@@ -66,7 +66,7 @@
           <span class="whitespace-nowrap">Multimodal pathology</span>
         </p>
         <img
-          src="/images/portrait.jpg"
+          src="%BASE_URL%images/portrait.jpg"
           width="810"
           height="1226"
           alt="Siyuan Chen at night, holding a pale bouquet and a blue tube."
@@ -80,7 +80,7 @@
         </h2>
         <div class="mt-5 space-y-4">
           <p class="text-pretty">
-            I study questions where a good prediction is not the same thing as a cause. I am a research assistant with Dr. Jeremy Rubin at the MACHAMP Lab, University of Maryland, working on multimodal histopathology in head and neck cancer and on the design of an observational radiotherapy comparison. Previously I worked with Dr. Fahad Mostafa at Arizona State University on explainable models for Alzheimer’s disease. My MPH capstone, with Dr. Daniel Griffiths and Prof. Alex Collie, compared Australian compensation schemes for catastrophic injury.
+            I study questions where a good prediction is not the same thing as a cause. I am a research assistant with <a class="link" href="https://sph.umd.edu/people/jeremy-rubin">Dr. Jeremy Rubin</a> at the MACHAMP Lab, University of Maryland, working on multimodal histopathology in head and neck cancer and on the design of an observational radiotherapy comparison. Previously I worked with <a class="link" href="https://search.asu.edu/profile/5192026">Dr. Fahad Mostafa</a> at Arizona State University on explainable models for Alzheimer’s disease. My MPH capstone, with Dr. Daniel Griffiths and Prof. Alex Collie, compared Australian compensation schemes for catastrophic injury.
           </p>
           <p class="text-pretty">
             The through-line is specification and checking: write the target trial down before looking at outcomes, look at balance after matching, and keep a feature-importance ranking from being read as an effect. The same habit applies to administrative data, where a comparison is only as strong as the reports underneath it.
@@ -102,10 +102,6 @@
             </li>
           </ul>
         </div>
-
-        <p class="mt-8 text-pretty text-[1rem] leading-relaxed text-muted">
-          R, Python (scikit-learn, XGBoost, SHAP, EconML), Stata, QuPath, and LaTeX. English and Mandarin.
-        </p>
       </section>
 <section id="publications" class="mt-14 scroll-mt-32 border-t border-line pt-10" aria-labelledby="publications-heading">
         <h2 id="publications-heading" class="font-serif text-[1.65rem] font-medium leading-tight tracking-tight">
@@ -189,7 +185,7 @@
                 Multimodal cohort of cisplatin-treated oral cavity cancer
               </h3>
               <p class="mt-1 font-sans text-sm leading-relaxed text-muted">
-                MACHAMP Lab, University of Maryland · Advisor: Dr. Jeremy Rubin · April 2026 – present
+                MACHAMP Lab, University of Maryland · Advisor: <a class="link" href="https://sph.umd.edu/people/jeremy-rubin">Dr. Jeremy Rubin</a> · April 2026 – present
               </p>
               <p class="mt-3 text-pretty">
                 Assembled 43 cisplatin-treated oral cavity squamous cell carcinoma cases from TCGA-HNSC, linking diagnostic H&amp;E whole-slide images, RNA-seq, and clinical metadata. Scored a 10-gene glycolysis signature from TPM values, standardized within gene across the cohort, and started a QuPath review of which slides can support annotation and morphological features.
@@ -204,7 +200,7 @@
                 Causal plan for photon versus proton radiotherapy
               </h3>
               <p class="mt-1 font-sans text-sm leading-relaxed text-muted">
-                NIH R01 revision · PI: Dr. A. Sultan · Biostatistics with Dr. J. Rubin · Resubmitted October 2026
+                NIH R01 revision · PI: Dr. A. Sultan · Biostatistics with <a class="link" href="https://sph.umd.edu/people/jeremy-rubin">Dr. J. Rubin</a> · Resubmitted October 2026
               </p>
               <p class="mt-3 text-pretty">
                 Contributed the causal framework and statistical analysis plan for a 400-participant study of oral toxicity and the oral microbiome after proton versus photon radiotherapy for oropharyngeal cancer. The plan fixes eligibility, treatment strategies, time zero, and the causal contrast before outcomes are analyzed. Estimation uses coarsened exact matching on HPV status and concurrent chemotherapy, then an inverse-probability-weighted marginal structural model, with weight truncation, longitudinal microbiome models, Holm control for two confirmatory endpoints, and multiple imputation with a tipping-point check.
@@ -219,7 +215,7 @@
                 Explanation and causal association in Alzheimer’s disease risk
               </h3>
               <p class="mt-1 font-sans text-sm leading-relaxed text-muted">
-                Mostafa Lab, Arizona State University · Advisor: Dr. Fahad Mostafa · March – November 2026
+                Mostafa Lab, Arizona State University · Advisor: <a class="link" href="https://search.asu.edu/profile/5192026">Dr. Fahad Mostafa</a> · March – November 2026
               </p>
               <p class="mt-3 text-pretty">
                 Built classifiers for Alzheimer’s diagnosis in 2,149 adults aged 60–90. Gradient boosting had the highest discrimination (AUROC 0.946; 95% CI 0.92–0.97). Penalized regression, random forest, gradient boosting, and SHAP agreed on a short list of global markers — functional assessment, activities of daily living, MMSE, memory complaints, and behavioral problems — while patient-level explanations differed. Cross-fitted double machine learning did not support lifestyle associations, which is reported separately from predictive performance.
@@ -269,7 +265,7 @@
           <figure class="reel-card">
             <div class="aspect-[3/4] overflow-hidden border border-line">
               <img
-                src="/images/skiing.jpg"
+                src="%BASE_URL%images/skiing.jpg"
                 width="900"
                 height="1200"
                 alt="Siyuan Chen skiing on a snowy slope, one pole raised, with bare trees behind."
@@ -286,7 +282,7 @@
           <figure class="reel-card">
             <div class="aspect-[3/4] overflow-hidden border border-line">
               <img
-                src="/images/road-trip.jpg"
+                src="%BASE_URL%images/road-trip.jpg"
                 width="1080"
                 height="1620"
                 alt="Siyuan Chen standing by the open door of a van on a road trip."
@@ -303,7 +299,7 @@
           <figure class="reel-card">
             <div class="aspect-[3/4] overflow-hidden border border-line">
               <img
-                src="/images/guitar.jpg"
+                src="%BASE_URL%images/guitar.jpg"
                 width="1000"
                 height="1498"
                 alt="Siyuan Chen holding a black electric guitar in a shop."
@@ -322,7 +318,7 @@
               <video
                 id="skydive"
                 class="h-full w-full object-cover"
-                poster="/images/skydive.jpg"
+                poster="%BASE_URL%images/skydive.jpg"
                 width="960"
                 height="540"
                 muted
@@ -332,7 +328,7 @@
                 preload="metadata"
                 aria-label="Four-second skydiving clip. Muted."
               >
-                <source src="/images/skydive.mp4" type="video/mp4" />
+                <source src="%BASE_URL%images/skydive.mp4" type="video/mp4" />
               </video>
             </div>
             <figcaption class="mt-3">
@@ -372,7 +368,7 @@
             <div class="grid gap-1 sm:grid-cols-[7.5rem_1fr] sm:items-center sm:gap-4">
               <dt class="font-sans text-sm text-muted">CV</dt>
               <dd>
-                <a class="cv-btn" href="/Siyuan-Chen-CV.pdf" download="Siyuan-Chen-CV.pdf">Download CV</a>
+                <a class="cv-btn" href="%BASE_URL%Siyuan-Chen-CV.pdf" download="Siyuan-Chen-CV.pdf">Download CV</a>
               </dd>
             </div>
           </dl>
