@@ -36,6 +36,7 @@
         <nav class="mt-3" aria-label="Sections">
           <ul class="flex flex-wrap gap-x-4 gap-y-1 font-sans text-[0.8125rem] text-muted">
             <li><a class="no-underline hover:text-ink" href="#about">About</a></li>
+            <li><a class="no-underline hover:text-ink" href="#interests">Interests</a></li>
             <li><a class="no-underline hover:text-ink" href="#research">Research</a></li>
             <li><a class="no-underline hover:text-ink" href="#publications">Publications</a></li>
             <li><a class="no-underline hover:text-ink" href="#projects">Projects</a></li>
@@ -46,23 +47,30 @@
     </header>
 
     <main id="content" class="mx-auto max-w-[40.5rem] px-5 pb-20 sm:px-6">
-      <div id="top" class="pt-12 sm:pt-16">
-        <p class="font-sans text-[0.72rem] font-medium uppercase tracking-[0.18em] text-muted">
-          Epidemiology and biostatistics
-        </p>
-        <h1 class="mt-3 max-w-[16ch] text-[2.65rem] font-medium leading-[1.05] tracking-[-0.025em] text-balance sm:text-[3.35rem]">
-          Siyuan (Ricole) Chen
-        </h1>
-        <p class="mt-6 text-lg leading-snug text-pretty">
-          Research Assistant, MACHAMP Lab, University of Maryland.
-        </p>
-        <p class="mt-3 font-sans text-sm leading-relaxed text-muted">
-          Causal inference
-          <span class="px-1.5 text-faint" aria-hidden="true">·</span>
-          Explainable risk models
-          <span class="px-1.5 text-faint" aria-hidden="true">·</span>
-          Multimodal pathology
-        </p>
+      <div id="top" class="grid items-end gap-8 pt-12 sm:grid-cols-[minmax(0,1fr)_13.5rem] sm:gap-10 sm:pt-16">
+        <div>
+          <p class="font-sans text-[0.72rem] font-medium uppercase tracking-[0.18em] text-muted">
+            Epidemiology and biostatistics
+          </p>
+          <h1 class="mt-3 text-[2.65rem] font-medium leading-[1.05] tracking-[-0.025em] text-balance sm:text-[2.85rem]">
+            Siyuan (Ricole) Chen
+          </h1>
+          <p class="mt-6 text-lg leading-snug text-pretty">
+            Research Assistant, MACHAMP Lab, University of Maryland.
+          </p>
+          <p class="mt-3 flex flex-wrap gap-x-3 gap-y-1 font-sans text-sm leading-relaxed text-muted">
+            <span class="whitespace-nowrap">Causal inference</span>
+            <span class="whitespace-nowrap">Explainable risk models</span>
+            <span class="whitespace-nowrap">Multimodal pathology</span>
+          </p>
+        </div>
+        <img
+          src="/images/portrait.jpg"
+          width="810"
+          height="1226"
+          alt="Siyuan Chen at night, holding a pale bouquet and a blue tube."
+          class="w-52 border border-line sm:w-full"
+        />
       </div>
 
       <section id="about" class="mt-14 scroll-mt-32 border-t border-line pt-10" aria-labelledby="about-heading">
@@ -97,6 +105,51 @@
         <p class="mt-8 text-pretty text-[1rem] leading-relaxed text-muted">
           R, Python (scikit-learn, XGBoost, SHAP, EconML), Stata, QuPath, and LaTeX. English and Mandarin.
         </p>
+      </section>
+
+      <section id="interests" class="mt-14 scroll-mt-32 border-t border-line pt-10" aria-labelledby="interests-heading">
+        <h2 id="interests-heading" class="font-serif text-[1.65rem] font-medium leading-tight tracking-tight">
+          Interests
+        </h2>
+        <p class="mt-5 max-w-[36rem] text-pretty">
+          Outside the work, I ski and take road trips.
+        </p>
+        <div class="mt-8 grid gap-10 sm:grid-cols-2 sm:gap-8">
+          <figure>
+            <div class="aspect-[3/4] overflow-hidden border border-line">
+              <img
+                src="/images/skiing.jpg"
+                width="900"
+                height="1200"
+                alt="Siyuan Chen skiing on a snowy slope, one pole raised, with bare trees behind."
+                class="h-full w-full object-cover object-center"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <figcaption class="mt-3">
+              <span class="block font-sans text-[0.72rem] font-medium uppercase tracking-[0.16em] text-muted">Skiing</span>
+              <span class="mt-1 block text-pretty">Winter, on a quiet slope.</span>
+            </figcaption>
+          </figure>
+          <figure>
+            <div class="aspect-[3/4] overflow-hidden border border-line">
+              <img
+                src="/images/road-trip.jpg"
+                width="1080"
+                height="1620"
+                alt="Siyuan Chen standing by the open door of a van on a road trip."
+                class="h-full w-full object-cover object-[center_28%]"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <figcaption class="mt-3">
+              <span class="block font-sans text-[0.72rem] font-medium uppercase tracking-[0.16em] text-muted">Road trips</span>
+              <span class="mt-1 block text-pretty">A long drive, and a stop with the door open.</span>
+            </figcaption>
+          </figure>
+        </div>
       </section>
 
       <section id="research" class="mt-14 scroll-mt-32 border-t border-line pt-10" aria-labelledby="research-heading">

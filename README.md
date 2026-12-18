@@ -26,4 +26,5 @@ npm run preview
 
 - 文案在 `index.html`
 - 样式在 `src/style.css`
+- 照片在 `public/images/`：`portrait.jpg` 在页首，`skiing.jpg` 和 `road-trip.jpg` 在 Interests
 - 替换 CV 时，把新的 PDF 保存为 `public/Siyuan-Chen-CV.pdf`，下载按钮的路径不用改
