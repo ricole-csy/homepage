@@ -24,10 +24,9 @@ npm run preview
 
 ## GitHub Pages
 
-推到 GitHub 上一个公开仓库的 `main` 分支后，`.github/workflows/pages.yml` 会构建并发布。仓库 Settings → Pages 的 Source 要选 GitHub Actions。
+代码在 [ricole-csy/homepage](https://github.com/ricole-csy/homepage)。推到 `main` 后，`.github/workflows/pages.yml` 会构建并发布。仓库 Settings → Pages 的 Source 要选 GitHub Actions。
 
-- 仓库名叫 `ricole-csy.github.io` 时，地址是 `https://ricole-csy.github.io`
-- 用别的仓库名时，地址是 `https://ricole-csy.github.io/<仓库名>/`，构建会按这个路径带上前缀
+发布地址是 [https://ricole-csy.github.io/homepage/](https://ricole-csy.github.io/homepage/)。
 
 ## 修改
 
